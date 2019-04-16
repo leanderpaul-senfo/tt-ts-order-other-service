@@ -2,7 +2,7 @@ package other.entity;
 
 import java.util.Date;
 
-public class CalculateSoldTicketResult {
+public class SoldTicket {
 
     private Date travelDate;
 
@@ -26,7 +26,7 @@ public class CalculateSoldTicketResult {
 
     private int highSoftBed;
 
-    public CalculateSoldTicketResult(){
+    public SoldTicket(){
         noSeat = 0;
         businessSeat = 0;
         firstClassSeat = 0;
